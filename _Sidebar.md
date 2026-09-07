@@ -1,16 +1,16 @@
 ## Yoink Wiki
 
-🏠 [Home](Home)
+🏠 [Home](🏠-Home)
 
 📥 [Installation](📥-Installation)
 
-🚀 [Getting Started](Getting-Started)
+🚀 [Getting Started](🚀-Getting-Started)
 
-❓ [FAQ](FAQ)
+❓ [FAQ](❓-FAQ)
 
-🛠️ [Troubleshooting](Troubleshooting)
+🛠️ [Troubleshooting](🛠️-Troubleshooting)
 
-🔒 [Privacy & Security](Privacy-and-Security)
+🔒 [Privacy & Security](🔒-Privacy-and-Security)
 
 ---
 
