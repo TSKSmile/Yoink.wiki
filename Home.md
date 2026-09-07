@@ -31,12 +31,6 @@ How to download and install Yoink.
 ### 🚀 [Getting Started](Getting-Started)
 Learn the basics of using Yoink.
 
-### 🎵 [Video & Audio Downloads](Video-and-Audio-Downloads)
-Learn about downloading video, audio, formats and quality options.
-
-### ⚙️ [Settings](Settings)
-Explanation of Yoink's settings and preferences.
-
 ### ❓ [FAQ](FAQ)
 Answers to commonly asked questions.
 
