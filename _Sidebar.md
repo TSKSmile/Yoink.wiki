@@ -10,7 +10,7 @@
 
 🛠️ [Troubleshooting](🛠️-Troubleshooting)
 
-🔒 [Privacy & Security](🔒-Privacy-and-Security)
+🔒 [Privacy & Security](🔒-Privacy-&-Security)
 
 ---
 
